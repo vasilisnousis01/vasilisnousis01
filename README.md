@@ -82,7 +82,7 @@ Harokopio University of Athens
 
 ## Connect
 
-- **LinkedIn:** [Vasilis Nousis](https://www.linkedin.com/in/vasilis-nousis-46b9b83b5/)
+- **LinkedIn:** [Vasilis Nousis](https://www.linkedin.com/in/vasilis-nousis/)
 - **Email:** vasilis.nousis01@gmail.com
 - **Location:** Athens, Greece
 
