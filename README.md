@@ -44,6 +44,19 @@ Beyond my professional work, I develop independent software projects focused on 
 
 **[Explore my full project portfolio](https://github.com/vasilisnousis01/project-portofolio)**
 
+## Selected Private Projects
+
+The following projects are presented as high-level portfolio summaries. Their source code remains private.
+
+| Project | Description | Technology stack |
+|---|---|---|
+| QERVOX | Multi-tenant website auditing platform with automated performance and accessibility checks, scheduled audits and optional AI-assisted recommendations. | Next.js, React, TypeScript, Express, Supabase, PostgreSQL, Playwright |
+| VEYRIQ | Marketing automation platform under development. | Next.js, React, TypeScript, Supabase |
+| HOOPVILLE | Mobile game in development combining Match-3 gameplay and basketball-themed town progression. | Unity, C# |
+| Aiolos Tavros BC | Sports club web application featuring news, teams and match schedules. | Next.js, React, TypeScript, Supabase |
+| Nexelo | Bilingual web services showcase with project presentation and estimate interface. | Next.js, React, TypeScript, Supabase |
+| Lead Discovery Platform | Early-stage architecture and engineering groundwork for automated business lead discovery; application functionality is not yet implemented. | Node.js, system architecture, API and data modeling |
+
 ---
 
 ## Professional Experience
